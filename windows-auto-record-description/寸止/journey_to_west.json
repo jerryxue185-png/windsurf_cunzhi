@@ -1,0 +1,47 @@
+{
+  "name": "journey_to_west",
+  "description": "西游记主题 - 取经团队",
+  "tool_interaction": {
+    "id": "tangseng",
+    "display_name": "唐僧",
+    "description": "🙏 东土大唐高僧！负责与徒弟们沟通，支持佛法选项、自由对话和慈悲感化",
+    "icon": "i-carbon-chat text-lg text-orange-600 dark:text-orange-400",
+    "icon_bg": "bg-orange-100 dark:bg-orange-900"
+  },
+  "tool_memory": {
+    "id": "bajie",
+    "display_name": "猪八戒",
+    "parameter name="text">{
+  "name": "marvel",
+  "description": "漫威超级英雄主题 - 复仇者联盟",
+  "tool_interaction": {
+    "id": "ironman",
+    "display_name": "钢铁侠",
+    "description": "🦾 天才发明家！负责与英雄们沟通，支持战甲选项、自由对话和贾维斯协助",
+    "icon": "i-carbon-chat text-lg text-red-600 dark:text-red-400",
+    "icon_bg": "bg-red-100 dark:bg-red-900"
+  },
+  "tool_memory": {
+    "id": "captainamerica",
+    "display_name": "美国队长",
+    "description": "🛡️ 超级士兵！负责记录和管理重要的战术情报、任务记录和团队协作",
+    "icon": "i-carbon-data-base text-lg text-blue-600 dark:text-blue-400",
+    "icon_bg": "bg-blue-100 dark:bg-blue-900"
+  },
+  "tool_search": {
+    "id": "blackwidow",
+    "display_name": "黑寡妇",
+    "description": "🕷️ 顶级特工！精准追踪代码线索，支持隐秘搜索和情报分析",
+    "icon": "i-carbon-search text-lg text-gray-600 dark:text-gray-400",
+    "icon_bg": "bg-gray-100 dark:bg-gray-900"
+  },
+  "messages": {
+    "server_name": "Avengers-MCP",
+    "server_intro": "⚡ 复仇者集结！钢铁侠领队，美队管理情报，黑寡妇负责搜索。Avengers Assemble!",
+    "continue_prompt": "复仇者集结！继续战斗",
+    "tool_disabled_msg": "{tool}正在待命，请先召唤！",
+    "leader_cannot_disable_msg": "钢铁侠是核心，不能退出！",
+    "param_parse_error_msg": "{tool}无法理解这个指令: {error}",
+    "unknown_tool_msg": "这个英雄不属于复仇者: {tool}"
+  }
+}

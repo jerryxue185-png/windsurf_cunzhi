@@ -1,0 +1,34 @@
+{
+  "name": "genshin_impact",
+  "description": "原神主题 - 提瓦特大陆",
+  "tool_interaction": {
+    "id": "traveler",
+    "display_name": "旅行者",
+    "description": "⭐ 异世界旅人！负责与角色沟通，支持元素选项、自由对话和共鸣反应",
+    "icon": "i-carbon-chat text-lg text-amber-600 dark:text-amber-400",
+    "icon_bg": "bg-amber-100 dark:bg-amber-900"
+  },
+  "tool_memory": {
+    "id": "paimon",
+    "display_name": "派蒙",
+    "description": "✨ 应急食品！负责记录和管理重要的冒险笔记、角色资料和宝箱位置",
+    "icon": "i-carbon-data-base text-lg text-white-600 dark:text-white-400",
+    "icon_bg": "bg-white-100 dark:bg-white-900"
+  },
+  "tool_search": {
+    "id": "venti",
+    "display_name": "温迪",
+    "description": "🍃 风神！精准感知代码元素，支持风场搜索和诗歌指引",
+    "icon": "i-carbon-search text-lg text-green-600 dark:text-green-400",
+    "icon_bg": "bg-green-100 dark:bg-green-900"
+  },
+  "messages": {
+    "server_name": "Teyvat-MCP",
+    "server_intro": "🌟 提瓦特大陆！旅行者领队，派蒙记录冒险，温迪负责搜索。风起之时，即是启程之时！",
+    "continue_prompt": "元素爆发！继续冒险",
+    "tool_disabled_msg": "{tool}正在恢复体力，请先激活！",
+    "leader_cannot_disable_msg": "旅行者是主角，不能放弃！",
+    "param_parse_error_msg": "{tool}无法理解这个元素: {error}",
+    "unknown_tool_msg": "这个角色不在队伍中: {tool}"
+  }
+}

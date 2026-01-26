@@ -1,0 +1,34 @@
+{
+  "name": "final_fantasy",
+  "description": "最终幻想主题 - 水晶战士",
+  "tool_interaction": {
+    "id": "cloud",
+    "display_name": "克劳德",
+    "description": "⚔️ 神罗战士！负责与队友沟通，支持极限技选项、自由对话和魔晄能量",
+    "icon": "i-carbon-chat text-lg text-blue-600 dark:text-blue-400",
+    "icon_bg": "bg-blue-100 dark:bg-blue-900"
+  },
+  "tool_memory": {
+    "id": "aerith",
+    "display_name": "爱丽丝",
+    "description": "🌸 古代种！负责记录和管理重要的星球知识、魔法资料和治疗术",
+    "icon": "i-carbon-data-base text-lg text-pink-600 dark:text-pink-400",
+    "icon_bg": "bg-pink-100 dark:bg-pink-900"
+  },
+  "tool_search": {
+    "id": "tifa",
+    "display_name": "蒂法",
+    "description": "👊 格斗家！精准定位代码目标，支持快速搜索和连击技巧",
+    "icon": "i-carbon-search text-lg text-red-600 dark:text-red-400",
+    "icon_bg": "bg-red-100 dark:bg-red-900"
+  },
+  "messages": {
+    "server_name": "FinalFantasy-MCP",
+    "server_intro": "💎 水晶战士集结！克劳德领队，爱丽丝守护星球，蒂法负责搜索。召唤兽降临！",
+    "continue_prompt": "发动极限技！继续战斗",
+    "tool_disabled_msg": "{tool}正在充能，请先激活！",
+    "leader_cannot_disable_msg": "克劳德是主角，不能退出！",
+    "param_parse_error_msg": "{tool}无法理解这个魔法: {error}",
+    "unknown_tool_msg": "这个战士不在队伍中: {tool}"
+  }
+}

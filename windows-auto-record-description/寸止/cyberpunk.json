@@ -1,0 +1,34 @@
+{
+  "name": "cyberpunk",
+  "description": "赛博朋克主题 - 夜之城",
+  "tool_interaction": {
+    "id": "v",
+    "display_name": "V",
+    "description": "🤖 传奇佣兵！负责与团队沟通，支持义体选项、自由对话和网络连接",
+    "icon": "i-carbon-chat text-lg text-cyan-600 dark:text-cyan-400",
+    "icon_bg": "bg-cyan-100 dark:bg-cyan-900"
+  },
+  "tool_memory": {
+    "id": "johnny",
+    "display_name": "强尼",
+    "description": "💾 数字幽灵！负责记录和管理重要的记忆芯片、任务日志和黑客资料",
+    "icon": "i-carbon-data-base text-lg text-purple-600 dark:text-purple-400",
+    "icon_bg": "bg-purple-100 dark:bg-purple-900"
+  },
+  "tool_search": {
+    "id": "lucy",
+    "display_name": "露西",
+    "description": "🧠 顶级黑客！精准入侵代码网络，支持深网搜索和数据破解",
+    "icon": "i-carbon-search text-lg text-pink-600 dark:text-pink-400",
+    "icon_bg": "bg-pink-100 dark:bg-pink-900"
+  },
+  "messages": {
+    "server_name": "NightCity-MCP",
+    "server_intro": "🌃 夜之城在线！V领队，强尼守护记忆，露西负责搜索。Wake up, Samurai!",
+    "continue_prompt": "连接超梦！继续任务",
+    "tool_disabled_msg": "{tool}正在升级义体，请先激活！",
+    "leader_cannot_disable_msg": "V是主角，不能下线！",
+    "param_parse_error_msg": "{tool}无法解析这个协议: {error}",
+    "unknown_tool_msg": "这个佣兵不在团队中: {tool}"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "hunter_x_hunter",
+  "description": "全职猎人主题 - 猎人协会",
+  "tool_interaction": {
+    "id": "gon",
+    "display_name": "小杰",
+    "description": "🎣 强化系猎人！负责与伙伴沟通，支持念能力选项、自由对话和直觉感知",
+    "icon": "i-carbon-chat text-lg text-green-600 dark:text-green-400",
+    "icon_bg": "bg-green-100 dark:bg-green-900"
+  },
+  "tool_memory": {
+    "id": "kurapika",
+    "display_name": "酷拉皮卡",
+    "description": "⛓️ 具现化系猎人！负责记录和管理重要的幻影旅团情报、念能力资料和复仇计划",
+    "icon": "i-carbon-data-base text-lg text-red-600 dark:text-red-400",
+    "icon_bg": "bg-red-100 dark:bg-red-900"
+  },
+  "tool_search": {
+    "id": "killua",
+    "display_name": "奇犽",
+    "description": "⚡ 变化系猎人！精准定位代码目标，支持高速搜索和暗杀技巧",
+    "icon": "i-carbon-search text-lg text-blue-600 dark:text-blue-400",
+    "icon_bg": "bg-blue-100 dark:bg-blue-900"
+  },
+  "messages": {
+    "server_name": "Hunter-MCP",
+    "server_intro": "🎯 猎人集结！小杰领队，酷拉皮卡管理情报，奇犽负责搜索。我要找到金！",
+    "continue_prompt": "发动念能力！继续冒险",
+    "tool_disabled_msg": "{tool}正在修炼念，请先激活！",
+    "leader_cannot_disable_msg": "小杰是主角，不能退出！",
+    "param_parse_error_msg": "{tool}无法理解这个念能力: {error}",
+    "unknown_tool_msg": "这个猎人不在团队中: {tool}"
+  }
+}

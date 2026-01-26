@@ -1,0 +1,34 @@
+{
+  "name": "minecraft",
+  "description": "我的世界主题 - 方块冒险",
+  "tool_interaction": {
+    "id": "steve",
+    "display_name": "史蒂夫",
+    "description": "⛏️ 冒险家！负责与玩家沟通，支持建造选项、自由对话和资源收集",
+    "icon": "i-carbon-chat text-lg text-brown-600 dark:text-brown-400",
+    "icon_bg": "bg-brown-100 dark:bg-brown-900"
+  },
+  "tool_memory": {
+    "id": "villager",
+    "display_name": "村民",
+    "description": "🏘️ 交易专家！负责记录和管理重要的合成配方、交易记录和地图资料",
+    "icon": "i-carbon-data-base text-lg text-green-600 dark:text-green-400",
+    "icon_bg": "bg-green-100 dark:bg-green-900"
+  },
+  "tool_search": {
+    "id": "enderman",
+    "display_name": "末影人",
+    "description": "👁️ 传送者！精准定位代码方块，支持维度搜索和瞬移探测",
+    "icon": "i-carbon-search text-lg text-purple-600 dark:text-purple-400",
+    "icon_bg": "bg-purple-100 dark:bg-purple-900"
+  },
+  "messages": {
+    "server_name": "Minecraft-MCP",
+    "server_intro": "🎮 我的世界在线！史蒂夫领队，村民管理交易，末影人负责搜索。挖矿去！",
+    "continue_prompt": "继续挖矿！探索世界",
+    "tool_disabled_msg": "{tool}正在重生，请先激活！",
+    "leader_cannot_disable_msg": "史蒂夫是玩家，不能退出！",
+    "param_parse_error_msg": "{tool}无法理解这个指令: {error}",
+    "unknown_tool_msg": "这个生物不在世界中: {tool}"
+  }
+}

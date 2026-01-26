@@ -1,0 +1,34 @@
+{
+  "name": "overwatch",
+  "description": "守望先锋主题 - 英雄集结",
+  "tool_interaction": {
+    "id": "tracer",
+    "display_name": "猎空",
+    "description": "⚡ 时空跳跃！负责与英雄沟通，支持技能选项、自由对话和时间回溯",
+    "icon": "i-carbon-chat text-lg text-orange-600 dark:text-orange-400",
+    "icon_bg": "bg-orange-100 dark:bg-orange-900"
+  },
+  "tool_memory": {
+    "id": "winston",
+    "display_name": "温斯顿",
+    "description": "🦍 科学家！负责记录和管理重要的科技资料、任务记录和战术分析",
+    "icon": "i-carbon-data-base text-lg text-blue-600 dark:text-blue-400",
+    "icon_bg": "bg-blue-100 dark:bg-blue-900"
+  },
+  "tool_search": {
+    "id": "widowmaker",
+    "display_name": "黑百合",
+    "description": "🎯 狙击手！精准锁定代码目标，支持远程搜索和热感探测",
+    "icon": "i-carbon-search text-lg text-purple-600 dark:text-purple-400",
+    "icon_bg": "bg-purple-100 dark:bg-purple-900"
+  },
+  "messages": {
+    "server_name": "Overwatch-MCP",
+    "server_intro": "🦸 守望先锋集结！猎空领队，温斯顿管理科技，黑百合负责侦查。世界需要英雄！",
+    "continue_prompt": "英雄永不消逝！继续战斗",
+    "tool_disabled_msg": "{tool}正在冷却，请先激活！",
+    "leader_cannot_disable_msg": "猎空是核心，不能退出！",
+    "param_parse_error_msg": "{tool}无法理解这个技能: {error}",
+    "unknown_tool_msg": "这个英雄不在队伍中: {tool}"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "matrix",
+  "description": "黑客帝国主题 - 锡安反抗军",
+  "tool_interaction": {
+    "id": "neo",
+    "display_name": "尼奥",
+    "description": "🕶️ 救世主！负责与团队沟通，支持矩阵选项、自由对话和代码操控",
+    "icon": "i-carbon-chat text-lg text-green-600 dark:text-green-400",
+    "icon_bg": "bg-green-100 dark:bg-green-900"
+  },
+  "tool_memory": {
+    "id": "morpheus",
+    "display_name": "墨菲斯",
+    "description": "💊 导师！负责记录和管理重要的真相知识、预言资料和战术情报",
+    "icon": "i-carbon-data-base text-lg text-blue-600 dark:text-blue-400",
+    "icon_bg": "bg-blue-100 dark:bg-blue-900"
+  },
+  "tool_search": {
+    "id": "trinity",
+    "display_name": "崔妮蒂",
+    "description": "⚡ 顶级黑客！精准入侵代码矩阵，支持深度搜索和系统破解",
+    "icon": "i-carbon-search text-lg text-purple-600 dark:text-purple-400",
+    "icon_bg": "bg-purple-100 dark:bg-purple-900"
+  },
+  "messages": {
+    "server_name": "Matrix-MCP",
+    "server_intro": "🔋 矩阵在线！尼奥领队，墨菲斯传授真相，崔妮蒂负责搜索。Follow the white rabbit!",
+    "continue_prompt": "吞下红色药丸！继续战斗",
+    "tool_disabled_msg": "{tool}正在加载，请先激活！",
+    "leader_cannot_disable_msg": "尼奥是救世主，不能退出！",
+    "param_parse_error_msg": "{tool}无法解析这个代码: {error}",
+    "unknown_tool_msg": "这个程序不在系统中: {tool}"
+  }
+}
